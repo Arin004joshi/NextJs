@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "seed": "tsx scripts/seed.mts"
+    "seed": "dotenv -e .env.local -- tsx scripts/seed.mts"
   },
   "dependencies": {
     "mongoose": "^8.19.2",
@@ -21,6 +21,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
+    "dotenv-cli": "^10.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.0.0",
     "esm": "^3.2.25",

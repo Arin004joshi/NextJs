@@ -1,6 +1,6 @@
-import dbConnect from '../lib/db.ts'; 
-import Product from '../models/Product.ts'; 
-import { mockProducts } from '../data/mock-products.ts'
+import dbConnect from '../lib/db.ts';
+import Product from '../models/Product.ts';
+import { mockProducts } from '../data/mock-products.mts';
 
 async function seedDatabase() {
     console.log('Starting database seeding...');
